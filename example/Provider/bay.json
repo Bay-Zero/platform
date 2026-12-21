@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "example.provider",
+  "kind": "provider",
+  "version": "1.0.0",
+  "start": ["bun", "main.js"],
+  "dependencies": {},
+  "capabilities": [
+    "example.provider.v1.echo",
+    "notify.example.v1.deliver",
+    "verify.examplekey.v1.begin",
+    "verify.examplekey.v1.complete",
+    "verify.examplekey.v1.attestContinuity"
+  ],
+  "permissions": ["bay.configuration.v1.read"]
+}

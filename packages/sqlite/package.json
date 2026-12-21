@@ -1,0 +1,10 @@
+{
+  "name": "@bay-zero/sqlite",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@bay-zero/contracts": "workspace:^",
+    "@bay-zero/sdk": "workspace:^",
+    "@bay-zero/sql": "workspace:^"
+  }
+}

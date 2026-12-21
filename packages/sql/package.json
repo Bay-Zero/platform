@@ -1,0 +1,9 @@
+{
+  "name": "@bay-zero/sql",
+  "private": true,
+  "type": "module",
+  "exports": "./index.ts",
+  "dependencies": {
+    "@bay-zero/contracts": "workspace:^"
+  }
+}

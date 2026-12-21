@@ -1,0 +1,17 @@
+#!/bin/sh
+set -eu
+root=${BAY_ROOT:-/opt/bay-zero}
+unit=${BAY_UNIT:-bay-zero.service}
+case "$unit" in bay-zero.service|bay-zero-*.service) ;; *) exit 2 ;; esac
+case "$unit" in *[!a-z0-9.-]*) exit 2 ;; esac
+export BAY_ROOT="$root"
+case "${1:-}" in
+ status) "$root/recovery/supervisor" status; systemctl --user status "$unit" ;;
+ logs) exec journalctl --user -u "$unit" -n 100 ;;
+ restart|stop) exec systemctl --user "$1" "$unit" ;;
+ safe|normal|rollback)
+  systemctl --user stop "$unit"
+  "$root/recovery/supervisor" "$1"
+  exec systemctl --user start "$unit" ;;
+ *) echo 'Usage: recovery status|logs|restart|stop|safe|normal|rollback' >&2; exit 2 ;;
+esac

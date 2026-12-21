@@ -1,0 +1,120 @@
+{
+  "lockfileVersion": 2,
+  "configVersion": 1,
+  "workspaces": {
+    "": {
+      "name": "bay-zero",
+      "devDependencies": {
+        "@bay-zero/contracts": "workspace:*",
+        "@bay-zero/core": "workspace:*",
+        "@bay-zero/sdk": "workspace:*",
+        "@types/bun": "latest",
+        "prettier": "^3.6.2",
+        "typescript": "^5.9.3",
+      },
+    },
+    "packages/contracts": {
+      "name": "@bay-zero/contracts",
+      "version": "0.1.0",
+      "dependencies": {
+        "semver": "^7.8.6",
+      },
+      "devDependencies": {
+        "@types/semver": "^7.8.0",
+      },
+    },
+    "packages/core": {
+      "name": "@bay-zero/core",
+      "version": "0.1.0",
+      "dependencies": {
+        "@bay-zero/contracts": "workspace:^",
+        "@bay-zero/sdk": "workspace:^",
+        "semver": "^7.8.6",
+      },
+      "devDependencies": {
+        "@types/semver": "^7.8.0",
+      },
+    },
+    "packages/files": {
+      "name": "@bay-zero/files",
+      "dependencies": {
+        "@bay-zero/contracts": "workspace:^",
+        "@bay-zero/sdk": "workspace:^",
+      },
+    },
+    "packages/password": {
+      "name": "@bay-zero/password",
+      "dependencies": {
+        "@bay-zero/contracts": "workspace:^",
+        "@bay-zero/sdk": "workspace:^",
+      },
+    },
+    "packages/postgres": {
+      "name": "@bay-zero/postgres",
+      "dependencies": {
+        "@bay-zero/contracts": "workspace:^",
+        "@bay-zero/sdk": "workspace:^",
+        "@bay-zero/sql": "workspace:^",
+      },
+    },
+    "packages/sdk": {
+      "name": "@bay-zero/sdk",
+      "version": "0.1.0",
+      "dependencies": {
+        "@bay-zero/contracts": "workspace:^",
+      },
+    },
+    "packages/sql": {
+      "name": "@bay-zero/sql",
+      "dependencies": {
+        "@bay-zero/contracts": "workspace:^",
+      },
+    },
+    "packages/sqlite": {
+      "name": "@bay-zero/sqlite",
+      "dependencies": {
+        "@bay-zero/contracts": "workspace:^",
+        "@bay-zero/sdk": "workspace:^",
+        "@bay-zero/sql": "workspace:^",
+      },
+    },
+    "packages/supervisor": {
+      "name": "@bay-zero/supervisor",
+    },
+  },
+  "packages": {
+    "@bay-zero/contracts": ["@bay-zero/contracts@workspace:packages/contracts"],
+
+    "@bay-zero/core": ["@bay-zero/core@workspace:packages/core"],
+
+    "@bay-zero/files": ["@bay-zero/files@workspace:packages/files"],
+
+    "@bay-zero/password": ["@bay-zero/password@workspace:packages/password"],
+
+    "@bay-zero/postgres": ["@bay-zero/postgres@workspace:packages/postgres"],
+
+    "@bay-zero/sdk": ["@bay-zero/sdk@workspace:packages/sdk"],
+
+    "@bay-zero/sql": ["@bay-zero/sql@workspace:packages/sql"],
+
+    "@bay-zero/sqlite": ["@bay-zero/sqlite@workspace:packages/sqlite"],
+
+    "@bay-zero/supervisor": ["@bay-zero/supervisor@workspace:packages/supervisor"],
+
+    "@types/bun": ["@types/bun@1.5.0", "", { "dependencies": { "bun-types": "1.5.0" } }, "sha512-0M9ZFP/obsQnRCvch2JAtu4i4NOCs3Joij6C/vIeAnAql2Af90NZbgrFIOY/5KCZPQ0ModYyEfF6iCD95zsawQ=="],
+
+    "@types/node": ["@types/node@26.6.12", "", { "dependencies": { "undici-types": "~8.9.0" } }, "sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg=="],
+
+    "@types/semver": ["@types/semver@7.8.0", "", {}, "sha512-1mAINjtQCXXeLkJ9ehXkwOcBpqtLxiVtKhpUf83DdRNdQKV0iXZpaHYqRr7nj+wvxuJzoAmAwXI+sCNMv1CzLQ=="],
+
+    "bun-types": ["bun-types@1.5.0", "", { "dependencies": { "@types/node": "*", "undici-types": "*" } }, "sha512-HRxf3tNMrtEtkN0nxmBQYyMGxXufB67mFDxuDqxjvBsPsl7w1sdegPZbB7m8I57YhK+wMCNQt3yaKI4NFATr6w=="],
+
+    "prettier": ["prettier@3.10.3", "", { "bin": { "prettier": "bin/prettier.cjs" } }, "sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA=="],
+
+    "semver": ["semver@7.8.6", "", { "bin": { "semver": "bin/semver.js" } }, "sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw=="],
+
+    "typescript": ["typescript@5.9.3", "", { "bin": { "tsc": "bin/tsc", "tsserver": "bin/tsserver" } }, "sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw=="],
+
+    "undici-types": ["undici-types@8.9.0", "", {}, "sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg=="],
+  }
+}

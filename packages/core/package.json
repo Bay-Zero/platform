@@ -1,0 +1,14 @@
+{
+  "name": "@bay-zero/core",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": "./index.ts",
+  "dependencies": {
+    "@bay-zero/contracts": "workspace:^",
+    "@bay-zero/sdk": "workspace:^",
+    "semver": "^7.8.6"
+  },
+  "devDependencies": {
+    "@types/semver": "^7.8.0"
+  }
+}

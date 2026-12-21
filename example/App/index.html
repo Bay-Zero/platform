@@ -1,0 +1,35 @@
+<!doctype html><meta charset="utf-8" />
+<form>
+  <label>Method <input name="method" required /></label>
+  <label>JSON input <textarea name="input">{}</textarea></label>
+  <button disabled>Call</button>
+</form>
+<pre></pre>
+<script>
+  const form = document.querySelector("form"),
+    output = document.querySelector("pre");
+  let seq = 0;
+  function init(e) {
+    if (e.source !== parent || e.data !== "bay.workspace.v1" || !e.ports[0])
+      return;
+    removeEventListener("message", init);
+    const port = e.ports[0];
+    form.querySelector("button").disabled = false;
+    port.onmessage = ({ data }) => {
+      output.textContent = JSON.stringify(data, null, 2);
+    };
+    form.onsubmit = (event) => {
+      event.preventDefault();
+      try {
+        port.postMessage({
+          id: ++seq,
+          method: form.elements.method.value,
+          input: JSON.parse(form.elements.input.value),
+        });
+      } catch {
+        output.textContent = "Invalid JSON";
+      }
+    };
+  }
+  addEventListener("message", init);
+</script>

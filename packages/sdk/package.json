@@ -1,0 +1,9 @@
+{
+  "name": "@bay-zero/sdk",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": "./index.ts",
+  "dependencies": {
+    "@bay-zero/contracts": "workspace:^"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "bay-zero",
+  "private": true,
+  "type": "module",
+  "packageManager": "bun@1.5.0",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "bun packages/core/dev.ts",
+    "check": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@bay-zero/contracts": "workspace:*",
+    "@bay-zero/core": "workspace:*",
+    "@bay-zero/sdk": "workspace:*",
+    "@types/bun": "latest",
+    "prettier": "^3.6.2",
+    "typescript": "^5.9.3"
+  }
+}

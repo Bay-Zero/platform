@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Bay Zero</title><link rel="stylesheet" href="/bay.css"><script defer src="/bay.js"></script></head>
+<body><header><strong>Bay Zero</strong><nav></nav></header>
+<main><div id="notice" role="status"></div><section id="view" aria-live="polite">Connecting to your Bay…</section></main>
+<template id="login"><div class="access"><aside><h1></h1><p></p></aside><form><label id="setup">Setup token<input required name="token" autocomplete="off" type="password"></label><label>Username<input name="name" required autocomplete="username" pattern="[a-z0-9._\-]{1,64}"></label><label>Password<input name="password" type="password" required autocomplete="current-password"></label><button></button></form></div></template>
+</body></html>

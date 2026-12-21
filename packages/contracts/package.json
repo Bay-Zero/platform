@@ -1,0 +1,12 @@
+{
+  "name": "@bay-zero/contracts",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": "./index.ts",
+  "dependencies": {
+    "semver": "^7.8.6"
+  },
+  "devDependencies": {
+    "@types/semver": "^7.8.0"
+  }
+}

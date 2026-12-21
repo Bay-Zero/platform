@@ -1,0 +1,9 @@
+{
+  "name": "@bay-zero/password",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@bay-zero/contracts": "workspace:^",
+    "@bay-zero/sdk": "workspace:^"
+  }
+}
